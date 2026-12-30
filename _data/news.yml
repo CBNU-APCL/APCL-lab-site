@@ -48,7 +48,25 @@
         - "/assets/images/news/260826-4.jpg"
         - "/assets/images/news/260826-5.jpg"
 
-    
+- date: "2026.06.26"
+  title: "2026년 대학원생 연구논문 경진대회"
+  blocks:
+    - type: text
+      text: |
+        텍스트 수정!
+    - type: images
+      size: large
+      images:
+        - src: "/assets/images/news/260626-1.jpg"
+    - type: images
+      size: normal
+      images:
+        - "/assets/images/news/260626-2.jpg"
+        - "/assets/images/news/260626-3.jpg"
+        - "/assets/images/news/260626-4.jpg"
+    - type: text
+      text: |
+        텍스트 수정
 
 - date: "2026.05.19"
   title: "2026년 한국추진공학회 춘계학술대회"
